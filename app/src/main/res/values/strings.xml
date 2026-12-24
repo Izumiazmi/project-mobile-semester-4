@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">shareHope</string>
+
+    <!-- Welcome & Onboarding -->
+    <string name="title_welcome">Selamat Datang</string>
+    <string name="desc_welcome">Platform berbagi kebaikan untuk panti asuhan.</string>
+    <string name="btn_skip">Lewati</string>
+    <string name="btn_continue">Lanjutkan</string>
+
+    <!-- Dashboard Labels -->
+    <string name="welcome_donatur">Halo, %1$s! 👋</string>
+    <string name="subtitle_home">Mari berbagi kebaikan hari ini</string>
+    <string name="search_hint">Cari kampanye atau panti...</string>
+    <string name="category_label">Kategori</string>
+    <string name="urgent_label">Kebutuhan Mendesak</string>
+    <string name="featured_label">Kampanye Unggulan</string>
+
+    <!-- Donation Form -->
+    <string name="form_title">Form Ajuan Donasi</string>
+    <string name="form_subtitle">Lengkapi detail barang yang ingin Anda donasikan</string>
+    <string name="label_item_name">Nama Barang</string>
+    <string name="label_amount">Jumlah (Misal: 5 kg, 2 box)</string>
+    <string name="label_notes">Catatan Tambahan</string>
+    <string name="btn_send_donation">Kirim Ajuan Donasi</string>
+    <string name="btn_save_changes">Simpan Perubahan</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="edit_profile">Edit Profil</string>
+    <string name="help_center">Pusat Bantuan</string>
+    <string name="logout">Keluar Akun</string>
+
+    <!-- Status -->
+    <string name="status_submitted">Diajukan</string>
+    <string name="status_accepted">Diterima</string>
+    <string name="status_shipped">Dikirim</string>
+    <string name="status_completed">Selesai</string>
+    <string name="status_rejected">Ditolak</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_creamy_white">#FFFDF9</color>
+    <color name="orange_primary">#FF6D38</color>
+    <color name="bg_card_donatur">#FFF8F5</color>
+    <color name="bg_card_panti">#F4F8FF</color>
+
+    <color name="text_dark_charcoal">#1A1A1A</color>
+    <color name="text_secondary_slate">#7A869A</color>
+    <color name="text_body_gray">#5E6C84</color>
+    <color name="text_muted_gray">#888888</color>
+    <color name="orange_gradient_1">#FF6D38</color>
+    <color name="orange_gradient_2">#FF8355</color>
+    <color name="light_gray_card">#F5F5F5</color>
+    <color name="bottom_nav">#FFFFFF</color>
+    <color name="light_card">#F3F3F3</color>
+    <color name="orange_secondary">#FF8A5C</color>
+</resources>
